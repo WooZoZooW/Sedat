@@ -1,15 +1,15 @@
 :root {
   color-scheme: light;
-  --background: #f4f7fb;
+  --background: #f6f7f9;
   --foreground: #111827;
   --accent: #E30A17;
   --accent-secondary: #B20812;
   --primary-color: var(--accent-secondary);
   --text-color: var(--foreground);
-  --card-bg: rgba(255, 255, 255, 0.88);
-  --card-border: rgba(210, 228, 245, 0.8);
-  --glass-bg: rgba(255, 255, 255, 0.82);
-  --glass-border: rgba(200, 225, 248, 0.65);
+  --card-bg: rgba(255, 255, 255, 0.9);
+  --card-border: rgba(222, 228, 236, 0.9);
+  --glass-bg: rgba(255, 255, 255, 0.86);
+  --glass-border: rgba(214, 222, 232, 0.8);
   --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 
   /* Winter & Turkish Red Palette */
@@ -20,6 +20,68 @@
   --turkish-red-dark: #B20812;
   --turkish-white: #FFFFFF;
   --turkish-dark: #1A1A1A;
+
+  /* Seasonal palette (defaults = neutral) */
+  --season-accent: #8b9bb0;
+  --season-glow: rgba(160, 180, 205, 0.35);
+  --season-page-tint-1: rgba(220, 228, 240, 0.40);
+  --season-page-tint-2: rgba(235, 240, 248, 0.28);
+  --season-card-1: #f8fafc;
+  --season-card-2: #eef2f7;
+  --season-card-3: #fdfefe;
+  --season-card-border: rgba(210, 220, 232, 0.85);
+  --season-card-shadow: rgba(150, 165, 185, 0.18);
+  --season-card-dark-1: #12161d;
+  --season-card-dark-2: #0d1016;
+  --season-card-dark-3: #171c25;
+  --season-card-dark-border: rgba(80, 95, 115, 0.40);
+  --season-shape-a: #dbe4ee;
+  --season-shape-b: #c3d0de;
+  --season-hero-glow: rgba(180, 195, 215, 0.40);
+  --hero-image: url('/assets/hero_original.jpg');
+  --hero-position: center 45%;
+}
+
+:root[data-season="winter"] {
+  --season-accent: #8fc3ef;
+  --season-glow: rgba(150, 200, 255, 0.45);
+  --season-page-tint-1: rgba(200, 228, 255, 0.30);
+  --season-page-tint-2: rgba(215, 235, 255, 0.20);
+  --season-card-1: #f4f9ff;
+  --season-card-2: #e6f1fb;
+  --season-card-3: #fbfdff;
+  --season-card-border: rgba(190, 220, 245, 0.75);
+  --season-card-shadow: rgba(150, 195, 235, 0.22);
+  --season-card-dark-1: #101724;
+  --season-card-dark-2: #0c121c;
+  --season-card-dark-3: #131c2d;
+  --season-card-dark-border: rgba(65, 105, 155, 0.45);
+  --season-shape-a: #bcdcf8;
+  --season-shape-b: #9cc6ec;
+  --season-hero-glow: rgba(140, 195, 240, 0.45);
+  --hero-image: url('/assets/vw-golf-winter.jpg');
+  --hero-position: center 55%;
+}
+
+:root[data-season="autumn"] {
+  --season-accent: #cf7a3a;
+  --season-glow: rgba(230, 150, 70, 0.45);
+  --season-page-tint-1: rgba(255, 200, 150, 0.30);
+  --season-page-tint-2: rgba(200, 120, 60, 0.22);
+  --season-card-1: #fff7ef;
+  --season-card-2: #ffeeda;
+  --season-card-3: #fffdf9;
+  --season-card-border: rgba(215, 150, 95, 0.60);
+  --season-card-shadow: rgba(210, 140, 80, 0.25);
+  --season-card-dark-1: #241811;
+  --season-card-dark-2: #1a110b;
+  --season-card-dark-3: #2a1d14;
+  --season-card-dark-border: rgba(170, 110, 60, 0.40);
+  --season-shape-a: #f2c08f;
+  --season-shape-b: #d98c4f;
+  --season-hero-glow: rgba(230, 150, 70, 0.50);
+  --hero-image: url('/assets/car2-season.jpg');
+  --hero-position: center 45%;
 }
 
 :root[data-theme="dark"] {
@@ -48,19 +110,13 @@ body {
   color: var(--foreground);
   background: var(--background);
   background-image:
-    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(200, 228, 255, 0.3), transparent 70%),
-    radial-gradient(ellipse 60% 40% at 90% 40%, rgba(215, 235, 255, 0.2), transparent 60%);
+    radial-gradient(ellipse 80% 50% at 50% -10%, var(--season-page-tint-1), transparent 70%),
+    radial-gradient(ellipse 60% 40% at 90% 40%, var(--season-page-tint-2), transparent 60%);
   background-attachment: fixed;
   font-family: var(--font-geist-sans), Inter, system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   line-height: 1.6;
-}
-
-:root[data-theme="dark"] body {
-  background-image:
-    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(30, 60, 100, 0.35), transparent 70%),
-    radial-gradient(ellipse 60% 40% at 90% 40%, rgba(20, 45, 80, 0.25), transparent 60%);
 }
 
 a {
@@ -74,7 +130,7 @@ a {
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
   border: 1px solid var(--glass-border);
-  box-shadow: 0 8px 32px rgba(180, 205, 235, 0.15);
+  box-shadow: 0 8px 32px var(--season-card-shadow);
 }
 
 :root[data-theme="dark"] .glass {

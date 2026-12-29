@@ -1,7 +1,9 @@
 import Script from "next/script";
 import { LanguageProvider } from "../context/LanguageContext";
 import { ThemeProvider } from "../context/ThemeContext";
-import SnowEffect from "../components/shared/SnowEffect";
+import SeasonEffect from "../components/shared/SeasonEffect";
+import SeasonSync from "../components/shared/SeasonSync";
+import { getSeason } from "../lib/season";
 import "./globals.css";
 
 export const metadata = {
@@ -15,16 +17,22 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="de" suppressHydrationWarning>
+    <html lang="de" data-season={getSeason()} suppressHydrationWarning>
       <body style={{ margin: 0, fontFamily: 'sans-serif' }}>
         <Script
           id="theme-init"
           src="/theme-init.js"
           strategy="beforeInteractive"
         />
+        <Script
+          id="season-init"
+          src="/season-init.js"
+          strategy="beforeInteractive"
+        />
         <ThemeProvider>
           <LanguageProvider>
-            <SnowEffect />
+            <SeasonSync />
+            <SeasonEffect />
             {children}
           </LanguageProvider>
         </ThemeProvider>

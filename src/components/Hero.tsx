@@ -1,6 +1,5 @@
 'use client';
 
-import Image from 'next/image';
 import { useLanguage } from '../context/LanguageContext';
 import styles from './Hero.module.css';
 
@@ -9,14 +8,9 @@ export default function Hero() {
 
   return (
     <section className={styles.hero}>
+      <div className={styles.heroBg} role="img" aria-label="Fahrschule Sedat in Duisburg"></div>
       <div className={styles.overlay}></div>
-      <Image
-        src="/assets/vw-golf-winter.jpg"
-        alt="Volkswagen Golf im Winter"
-        fill
-        style={{ objectFit: 'cover' }}
-        priority
-      />
+      <div className={styles.seasonGlow}></div>
       <div className={styles.content}>
         <h1 className={styles.title}>
           {t('hero.title')} <span className="accent-text">Sedat</span>

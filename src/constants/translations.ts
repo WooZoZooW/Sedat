@@ -98,11 +98,11 @@ export const translations = {
     "pricing.item.lesson": { de: "Fahrstunde (45 Min.)", tr: "Direksiyon Dersi (45 dk)", en: "Driving Lesson (45 min)", ru: "Урок вождения (45 мин)" },
     "pricing.item.special": { de: "Besondere Ausbildungsfahrten (Überland, Autobahn, Nacht)", tr: "Özel Sürüşler (Şehir dışı, Otoyol, Gece)", en: "Special Driving Lessons (Cross-country, Highway, Night)", ru: "Специальные поездки (загородные, автобан, ночные)" },
     "pricing.item.instruction": { de: "Unterweisung am Fahrzeug (45 Min.)", tr: "Araç Tanıtımı (45 dk)", en: "Vehicle Instruction (45 min)", ru: "Инструктаж по автомобилю (45 мин)" },
-    "pricing.item.theory_exam": { de: "Theorie (Fahrschule)", tr: "Teori (Sürücü Kursu)", en: "Theory (Driving School)", ru: "Теория (Автошкола)" },
+    "pricing.item.theory_exam": { de: "Theorieprüfung", tr: "Teori Sınavı", en: "Theory Exam", ru: "Теоретический экзамен" },
     "pricing.item.theory_exam_hint": { de: "zzgl. 24,99 € TÜV Gebühr", tr: "+ 24,99 € TÜV Ücreti", en: "+ 24,99 € TÜV Fee", ru: "+ 24,99 € взнос в TÜV" },
-    "pricing.item.praxis_exam": { de: "Praxis (Fahrschule)", tr: "Pratik (Sürücü Kursu)", en: "Practical (Driving School)", ru: "Практика (Автошкола)" },
+    "pricing.item.praxis_exam": { de: "Praktische Prüfung", tr: "Pratik Sınav", en: "Practical Exam", ru: "Практический экзамен" },
     "pricing.item.praxis_exam_hint": { de: "zzgl. 129,83 € TÜV Gebühr", tr: "+ 129,83 € TÜV Ücreti", en: "+ 129,83 € TÜV Fee", ru: "+ 129,83 € взнос в TÜV" },
-    "pricing.item.praxis_exam_be": { de: "Praxis (Fahrschule)", tr: "Pratik (Sürücü Kursu)", en: "Practical (Driving School)", ru: "Практика (Автошкола)" },
+    "pricing.item.praxis_exam_be": { de: "Praktische Prüfung", tr: "Pratik Sınav", en: "Practical Exam", ru: "Практический экзамен" },
     "pricing.item.praxis_exam_be_hint": { de: "zzgl. 129,83 € TÜV Gebühr", tr: "+ 129,83 € TÜV Ücreti", en: "+ 129,83 € TÜV Fee", ru: "+ 129,83 € взнос в TÜV" },
 
     // Seminars
@@ -140,4 +140,13 @@ export const translations = {
     "promo.badgeApp": { de: "INKL. APP", tr: "UYGULAMA DAHİL", en: "INCL. APP", ru: "ВКЛ. ПРИЛОЖЕНИЕ" },
     "promo.badgeStatt": { de: "STATT 250€", tr: "250€ YERİNE", en: "INSTEAD OF 250€", ru: "ВМЕСТО 250€" },
     "promo.badgeHint": { de: "* Klick auf die Plakette", tr: "* Plakaya dokunun", en: "* Click the badge", ru: "* Нажмите на плашку" },
+    "promo.urgency.days": { de: "ONLY {days} DAYS LEFT!", tr: "SADECE {days} GÜN KALDI!", en: "ONLY {days} DAYS LEFT!", ru: "ОСТАЛОСЬ ВСЕГО {days} ДНЯ!" },
+    "promo.urgency.day": { de: "ONLY 1 DAY LEFT!", tr: "SADECE 1 GÜN KALDI!", en: "ONLY 1 DAY LEFT!", ru: "ОСТАЛСЯ ВСЕГО 1 ДЕНЬ!" },
+    "promo.urgency.lastDay": { de: "LETZTER TAG!", tr: "SON GÜN!", en: "LAST DAY!", ru: "ПОСЛЕДНИЙ ДЕНЬ!" },
+    "promo.urgency.hurry": {
+        de: "Jetzt noch schnell anmelden – bald ist Schluss!",
+        tr: "Hemen hızlıca kayıt olun – yakında sona eriyor!",
+        en: "Register quickly now – it's ending soon!",
+        ru: "Успейте записаться – скоро всё закончится!"
+    },
 };

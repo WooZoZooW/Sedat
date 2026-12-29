@@ -18,6 +18,17 @@
   }
 }
 
+.heroBg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background-image: var(--hero-image);
+  background-size: cover;
+  background-position: var(--hero-position);
+  background-repeat: no-repeat;
+  transform: scale(1.03);
+}
+
 .overlay {
   position: absolute;
   top: 0;
@@ -26,6 +37,16 @@
   bottom: 0;
   background: linear-gradient(180deg, rgba(10, 16, 28, 0.72) 0%, rgba(15, 24, 38, 0.45) 55%, var(--background) 100%);
   z-index: 1;
+}
+
+.seasonGlow {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: radial-gradient(ellipse 70% 65% at 72% 28%, var(--season-hero-glow) 0%, transparent 65%);
+  mix-blend-mode: screen;
+  opacity: 0.9;
+  pointer-events: none;
 }
 
 .content {
