@@ -21,8 +21,8 @@ Registergericht: Amtsgericht Duisburg
 
 Geschäftsführer Inh.: Sedat Kapcak
 
-Verantwortliche Leiterin:
-Emine Özkartal
+Verantwortlicher Leiter:
+Sedat Kapcak
 
 Zuständige Verwaltungsbehörden: Straßenverkehrsamt –
 Stadt Duisburg – Straßenverkehrsamt – www.duisburg.de

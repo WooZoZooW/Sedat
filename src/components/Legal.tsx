@@ -77,8 +77,8 @@ function ImpressumPanel() {
                     <p>Sedat Kapcak</p>
                 </div>
                 <div className={styles.card}>
-                    <h4>Verantwortliche Leiterin</h4>
-                    <p>Emine Özkartal</p>
+                    <h4>Verantwortlicher Leiter</h4>
+                    <p>Sedat Kapcak</p>
                 </div>
             </div>
 
